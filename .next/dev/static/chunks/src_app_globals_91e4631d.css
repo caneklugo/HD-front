@@ -1,0 +1,207 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+:root {
+  --color-bg: #fff;
+  --color-text: #140d09;
+  --color-muted: #352314;
+  --color-primary: #d9942a;
+  --color-primary-dark: #7f5226;
+  --color-accent: #fdc022;
+  --color-border: #e5e5e5;
+  --radius-md: 12px;
+  --shadow-soft: 0 10px 25px #00000014;
+}
+
+html, body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.app-shell {
+  flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+}
+
+.app-shell-main {
+  flex: 1;
+}
+
+.app-shell-footer {
+  color: var(--color-muted);
+  border-top: 1px solid var(--color-border);
+  padding: 1rem 1.5rem;
+  font-size: .85rem;
+}
+
+.navbar {
+  z-index: 20;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+  background: #fffc;
+  position: sticky;
+  top: 0;
+}
+
+.navbar-inner {
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: .75rem 1.5rem;
+  display: flex;
+}
+
+.navbar-logo {
+  letter-spacing: .04em;
+  color: var(--color-primary-dark);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.navbar-nav {
+  align-items: center;
+  gap: 1rem;
+  font-size: .95rem;
+  display: flex;
+}
+
+.nav-link {
+  color: var(--color-muted);
+  border-radius: 999px;
+  padding: .4rem .7rem;
+}
+
+.nav-link--active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.dogs-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  display: grid;
+}
+
+.card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  background: #fff;
+  padding: 1rem;
+}
+
+.card-title {
+  color: var(--color-primary-dark);
+  margin-bottom: .5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.input {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  outline: none;
+  width: 100%;
+  padding: .5rem .7rem;
+  font-size: .9rem;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px #d9942a40;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 999px;
+  justify-content: center;
+  align-items: center;
+  gap: .35rem;
+  padding: .55rem 1.1rem;
+  font-size: .9rem;
+  font-weight: 600;
+  transition: transform .12s, box-shadow .12s, background .12s;
+  display: inline-flex;
+}
+
+.btn:hover:not(:disabled) {
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: #fff;
+}
+
+.btn-secondary {
+  border: 1px solid var(--color-border);
+  color: var(--color-muted);
+  background: #fff;
+}
+
+.status {
+  margin-top: 1rem;
+  font-size: .9rem;
+}
+
+.status--loading {
+  color: var(--color-primary-dark);
+}
+
+.status--error {
+  color: #dc143c;
+}
+
+.status--success {
+  color: #0c8a46;
+}
+
+.form {
+  flex-direction: column;
+  gap: .75rem;
+  max-width: 480px;
+  margin-top: 1rem;
+  display: flex;
+}
+
+.form-row {
+  flex-direction: column;
+  gap: .3rem;
+  display: flex;
+}
+
+.form-label {
+  color: var(--color-muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 1rem;
+  }
+}
+
+/*# sourceMappingURL=src_app_globals_91e4631d.css.map*/
